@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Music website - O verdadeiro som de qualidade">
+    <meta name="author" content="Diego Francisco da Silva">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#000000">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Music WebSite - O Verdadeiro Som</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="navbar">
+            <img src="./assets/images/logo.png" alt="Logo do site" class="logo">
+            <ul>
+                <li>
+                    <a href="#">Home</a>
+                </li>
+                <li>
+                    <a href="#">Sobre</a>
+                </li>
+                <li>
+                    <a href="#">Especificação</a>
+                </li>
+                <li>
+                    <a href="#">Produto</a>
+                </li>
+                <li>
+                    <a href="#">Conexão</a>
+                </li>
+            </ul>
+        </div>
+        <div class="content">
+            <div class="left-col">
+                <h1>O<br>VERDADEIRO<br>SOM</h1>
+            </div>
+            <div class="right-col">
+                <p>Clique para ouvir</p>
+                <img src="./assets/images/play.png" alt="Botão de play" id="play_btn">
+            </div>
+        </div>
+    </div>
+    <audio id="song">
+        <source src="./assets/music/04 - Electrical Storm (William Orbit Mix) (New Song).mp3" type="audio/mp3">
+    </audio>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
